@@ -1,0 +1,12 @@
+{
+  "name": "College Gate Pass Management System",
+  "short_name": "Gate Pass",
+  "start_url": "/gatepass/index.php",
+  "display": "standalone",
+  "background_color": "#f4f7fc",
+  "theme_color": "#2563eb",
+  "icons": [
+    { "src": "assets/icon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
